@@ -1,0 +1,17 @@
+Run time (UTC): 2026-12-23 23:46:45 UTC
+FAST_MODE: FALSE
+N_CORES: 1
+Dependence calibration images: 1000
+Dependence independent test images: 1000
+Metric calibration images: 2000
+Metric images per evaluation group: 500
+Sensitivity block sides: 16,32,44,48,64
+Sensitivity calibration images: 2000
+Sensitivity evaluation images per model: 500
+Sensitivity runtime repetitions: 10
+Sensitivity effective-k definition: single-block entropy variance divided by independent-null MLSE variance
+Sensitivity runtime scope: entropy-map construction and sampling/averaging k windows; image generation excluded
+AE pairs per batch: 1180
+Master seeds: dependence=20260826, dependence-test=20260828,
+metric-calibration=20260827, null-test=20260829,
+histogram-bias=20260830, local-order=20260831, AE=20260901

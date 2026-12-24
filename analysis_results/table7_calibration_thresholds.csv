@@ -1,0 +1,6 @@
+"metric","tail","threshold"
+"global_entropy","lower",7.98705699373653
+"chi_square","upper",293.6578125
+"horizontal_correlation","upper",0.015639002149001
+"approximate_entropy_p","lower",0.0466008752215265
+"calibrated_mlse","lower",7.95119448472098
